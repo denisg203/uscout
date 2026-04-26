@@ -5,9 +5,9 @@
 ![Gemini AI](https://img.shields.io/badge/Gemini_2.5-8E75B2?logo=google&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-Scikit_Learn-F7931E?logo=scikit-learn&logoColor=white)
 
-**U-Scout** is a data-driven prototype built specifically for **FC Universitatea Cluj (U Cluj)**. It ingests massive amounts of raw Wyscout match data to identify high-potential prospects, calculate 1-to-1 tactical matches using Machine Learning, and generate executive AI scouting reports.
+**U-Scout** is a data-driven prototype built specifically for **FC Universitatea Cluj (U Cluj)**. It ingests massive amounts of raw match data to identify high-potential prospects, calculate 1-to-1 tactical matches using Machine Learning, and generate executive AI scouting reports.
 
-🏆 *This project was developed during the **SuperLiga Hackathon** organized by **Google Developer Group (GDG) UTCN** in collaboration with **FC Universitatea Cluj**.*
+🏆 *This project was developed during the **UHack Hackathon** organized by **Google Developer Group (GDG) UTCN** in collaboration with **FC Universitatea Cluj**.*
 
 **Hackathon Theme:** *"Transfer and Scouting Assistant - An AI powered scouting tool that recommends players based on performance data, filters and growth potential."*
 
@@ -48,10 +48,12 @@ CodeInBlackWite/
 │       ├── similarity.py      # Calculates the "Tactical Twin" score
 │       └── train.py           # ML Training script
 │
-├── Data/                      # 🚨 Required local data folder
-│   ├── players.csv            # Transfermarkt value data
-│   ├── u_cluj_current_squad.csv 
-│   └── Date - meciuri/        # Raw Wyscout JSON match files go here
+├── Data/                      # Mock Data for testing
+│   ├── players.csv            
+│   ├── current_squad.csv 
+│   └── Date - meciuri/        # JSON match files
+│       ├── players.json
+│       └── mock_match_player_stats.json
 │
 ├── Frontend/
 │   ├── main.py                # Main Streamlit application and routing
@@ -67,16 +69,14 @@ CodeInBlackWite/
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/yourusername/u-scout.git](https://github.com/yourusername/u-scout.git)
+git clone [https://github.com/denisg203/uscout.git](https://github.com/denisg203/uscout.git)
 cd u-scout
 ```
 
-### 2. Add your Data
-Because Wyscout data is proprietary, the raw match JSON files are not included in this repository. 
-* Create a folder named `Data` in the root directory.
-* Inside `Data`, create a folder named `Date - meciuri`.
-* Place your `players (1).json` and all `_players_stats.json` files inside `Data/Date - meciuri/`.
-* Place `players.csv` and `u_cluj_current_squad.csv` directly inside the `Data/` folder.
+### 2. A Note on Data (Mock Data Included)
+Because Wyscout and Transfermarkt data are proprietary, the original hundreds of JSON match files have been excluded from this repository. 
+
+To ensure the app is fully runnable for demonstration purposes, **Mock Data** has been provided in the `Data/` folder. This includes a dummy `players.json`, a dummy match stats file with `>200` minutes played (to bypass the Growth Potential filter), and dummy CSVs. You can run the app immediately to see the UI and ML Engine function with these dummy profiles.
 
 ### 3. Create a Virtual Environment & Install Dependencies
 ```bash
@@ -99,13 +99,13 @@ Get a free API key from [Google AI Studio](https://aistudio.google.com/).
 * **On Mac/Linux:** `export API_KEY="your_api_key_here"`
 
 ### 5. Train the Machine Learning Engine
-Before running the app for the first time, you must train the ML models to generate the pre-calculated tactical lookup tables.
+Before running the app for the first time, you must train the ML models to generate the pre-calculated tactical lookup tables based on the mock data.
 ```bash
 python Backend/models/train.py
 ```
 
 ### 6. Run the Application
-Make sure you are in the root folder, then launch Streamlit:
+Make sure you are in the root folder of the project, then launch Streamlit:
 ```bash
 streamlit run Frontend/main.py
 ```

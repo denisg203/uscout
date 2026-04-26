@@ -11,7 +11,7 @@ ROOT_DIR = os.path.dirname(BACKEND_DIR)
 SAVED_DATA_DIR = os.path.join(BASE_DIR, "saved_data")
 SAVED_MODELS_DIR = os.path.join(BASE_DIR, "saved_models")
 
-json_path = os.path.join(ROOT_DIR, "Data", "Date - meciuri", "players (1).json")
+json_path = os.path.join(ROOT_DIR, "Data", "Date - meciuri", "players.json")
 
 from Backend.models.feature_engineering import (
     TOP_FEATURES_PER_POSITION,
@@ -43,7 +43,7 @@ def _load_normalized(position: str) -> pd.DataFrame:
 @lru_cache(maxsize=1) # 🚨 FIX: Cache the massive JSON file in memory
 def _load_physical_data() -> dict:
     json_path = os.path.join(
-        _base_dir(), "..", "Date - meciuri", "players (1).json"
+        _base_dir(), "..", "Date - meciuri", "players.json"
     )
     try:
         with open(json_path, "r", encoding="utf-8") as f:

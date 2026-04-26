@@ -12,7 +12,7 @@ BACKEND_DIR = os.path.dirname(BASE_DIR)                 # /Backend/
 ROOT_DIR = os.path.dirname(BACKEND_DIR)                 # / (Root)
 
 DATA_DIR = os.path.join(ROOT_DIR, "Data", "Date - meciuri")
-PLAYERS_JSON_PATH = os.path.join(DATA_DIR, "players (1).json")
+PLAYERS_JSON_PATH = os.path.join(DATA_DIR, "players.json")
 
 SAVED_MODELS_DIR = os.path.join(BASE_DIR, "saved_models")
 SAVED_DATA_DIR = os.path.join(BASE_DIR, "saved_data")
@@ -24,7 +24,7 @@ os.makedirs(SAVED_DATA_DIR, exist_ok=True)
 df_matches = load_all_matches(DATA_DIR)
 df_players = aggregate_players(df_matches, min_minutes=45)
 
-PLAYERS_JSON_PATH = os.path.join(DATA_DIR, "players (1).json")
+PLAYERS_JSON_PATH = os.path.join(DATA_DIR, "players.json")
 
 with open(PLAYERS_JSON_PATH, "r", encoding="utf-8") as f:
     players_raw = json.load(f)

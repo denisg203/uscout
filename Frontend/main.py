@@ -14,10 +14,10 @@ from tab_squad import render_squad_tab
 from tab_search import render_search_tab
 
 DATA_DIR = os.path.join(ROOT_DIR, "Data")
-U_CLUJ_CSV = os.path.join(DATA_DIR, "u_cluj_current_squad.csv")
+U_CLUJ_CSV = os.path.join(DATA_DIR, "current_squad.csv")
 
 MECIURI_DIR = os.path.join(DATA_DIR, "Date - meciuri")
-PLAYERS_JSON = os.path.join(MECIURI_DIR, "players (1).json")
+PLAYERS_JSON = os.path.join(MECIURI_DIR, "players.json")
 
 st.set_page_config(
     page_title="U-Scout", 

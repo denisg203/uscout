@@ -1,0 +1,90 @@
+{
+    "meta": {
+        "total_items": 2,
+        "page_size": 1000,
+        "page_current": 1,
+        "page_count": 1,
+        "availableFilters": {
+            "fetches": [],
+            "filters": [],
+            "sorts": [],
+            "searches": [],
+            "advsearches": []
+        },
+        "appliedFilters": {
+            "fetch": [],
+            "filter": [],
+            "search": "",
+            "advsearch": [],
+            "sort": [],
+            "limit": 1000,
+            "page": 1
+        }
+    },
+    "players": [
+        {
+            "wyId": 100001,
+            "shortName": "J. Doe",
+            "firstName": "John",
+            "middleName": "",
+            "lastName": "Doe",
+            "height": 182,
+            "weight": 75,
+            "birthDate": "2004-05-15",
+            "birthArea": {
+                "id": 642,
+                "alpha2code": "RO",
+                "alpha3code": "ROU",
+                "name": "Romania"
+            },
+            "passportArea": {
+                "id": 642,
+                "alpha2code": "RO",
+                "alpha3code": "ROU",
+                "name": "Romania"
+            },
+            "role": {
+                "name": "Midfielder",
+                "code2": "MD",
+                "code3": "MID"
+            },
+            "foot": "right",
+            "currentTeamId": 67089,
+            "currentNationalTeamId": null,
+            "gender": "male",
+            "status": "active"
+        },
+        {
+            "wyId": 100002,
+            "shortName": "A. Smith",
+            "firstName": "Alex",
+            "middleName": "",
+            "lastName": "Smith",
+            "height": 190,
+            "weight": 85,
+            "birthDate": "2001-11-20",
+            "birthArea": {
+                "id": 642,
+                "alpha2code": "RO",
+                "alpha3code": "ROU",
+                "name": "Romania"
+            },
+            "passportArea": {
+                "id": 642,
+                "alpha2code": "RO",
+                "alpha3code": "ROU",
+                "name": "Romania"
+            },
+            "role": {
+                "name": "Defender",
+                "code2": "DF",
+                "code3": "DEF"
+            },
+            "foot": "left",
+            "currentTeamId": 67089,
+            "currentNationalTeamId": null,
+            "gender": "male",
+            "status": "active"
+        }
+    ]
+}
